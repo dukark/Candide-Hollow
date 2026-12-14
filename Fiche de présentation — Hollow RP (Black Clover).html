@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche de présentation — Hollow RP (Black Clover)</title>
+<meta name="description" content="Fiche de présentation d’un joueur RP, streamer Garry’s Mod depuis 2023, pour rejoindre Hollow (Black Clover RP).">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05040d;--glass:#13102bd9;--line:#ffffff1a;--txt:#ece9fb;--mut:#a9a5d1;--pink:#ff7ad9;--blue:#7c9bff;--amb:#ffb86b;--teal:#5cc8e8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+::selection{background:#ff7ad955}
+body{margin:0;background:var(--bg);color:var(--txt);font:18px/1.75 "Source Serif 4",Georgia,serif;counter-reset:s}
+h1,h2,h3,nav,.tag,.stat b,.big,.lbl,.who{font-family:"Chakra Petch",system-ui,sans-serif}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+.nebula{position:fixed;inset:-5%;z-index:0;background:radial-gradient(ellipse at 12% 8%,#4a1c8a99,transparent 55%),radial-gradient(ellipse at 92% 55%,#6a1c5f77,transparent 55%),radial-gradient(ellipse at 40% 108%,#0e4a7a77,transparent 55%);animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.12) translate(-2%,2%)}}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--blue),var(--pink),var(--amb));z-index:30}
+nav,main{position:relative;z-index:2}
+nav{position:sticky;top:0;background:#05040de6;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:10px 16px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav a{color:var(--mut);text-decoration:none;font-size:14px;padding:6px 14px;border-radius:999px;transition:.2s}
+nav a:hover,nav a:focus-visible{color:#fff;background:#ff7ad92b;outline:none}
+nav a.on{color:#fff;background:linear-gradient(90deg,#7c9bff44,#ff7ad944);box-shadow:inset 0 0 0 1px #ff7ad988}
+main{max-width:940px;margin:auto;padding:0 20px 90px}
+/* bannière */
+.banner{position:relative;margin:28px 0 0;padding:34px 24px 30px 58px;border:1px solid var(--line);border-radius:20px;background:radial-gradient(circle at 82% 50%,#5a2fb0aa,transparent 55%),#0a0720ee;overflow:hidden;display:grid;grid-template-columns:1fr 220px;align-items:center;gap:10px;box-shadow:0 0 70px #7c4dff2e}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,#ffffff12 50%,transparent 60%);transform:translateX(-100%);animation:shine 7s ease-in-out infinite}
+@keyframes shine{40%,100%{transform:translateX(100%)}}
+.banner .jp{position:absolute;left:16px;top:20px;bottom:20px;writing-mode:vertical-rl;color:#7a75a8;font-size:12px;letter-spacing:.3em}
+.lbl{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:13px;letter-spacing:.18em}
+.lbl i{flex:0 0 36px;height:1px;background:var(--pink)}.lbl em{color:var(--blue);font-style:normal}
+.big{margin:14px 0 0;line-height:.9;font-weight:700;font-size:clamp(50px,12.5vw,112px);text-transform:uppercase}
+.big .out{display:block;color:transparent;-webkit-text-stroke:2px #ece9fb}
+.big .fil{display:block;color:#d4d6e2;font-size:.78em}.big .fil b{color:var(--teal)}
+.fl{animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-9px) rotate(3deg)}}
+/* hero */
+.hero{padding:62px 0 52px;display:grid;grid-template-columns:1fr 230px;gap:24px;align-items:center;border-bottom:1px solid var(--line)}
+.hero h1{margin:.1em 0 0;font-size:clamp(38px,10.6vw,102px);line-height:1;letter-spacing:.03em;background:linear-gradient(100deg,var(--blue),var(--pink) 55%,var(--amb));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px #ff7ad955)}
+.hero .sub{font-family:"Chakra Petch",sans-serif;font-size:clamp(18px,3.4vw,25px);color:var(--blue);margin:.1em 0 .9em;letter-spacing:.06em}
+.hero p{font-style:italic;color:var(--mut);max-width:560px;font-size:19px}
+.tag{display:inline-block;border:1px solid #ff7ad99a;color:var(--pink);padding:2px 14px;margin:4px 6px 0 0;font-size:13px;border-radius:999px;background:#ff7ad911}
+.spin{transform-origin:100px 100px;animation:spin 26s linear infinite}.spin.r{animation-duration:40s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:660px){.hero,.banner{grid-template-columns:1fr}.banner{padding-left:44px}.banner svg,.hero svg{max-width:170px;margin:auto}}
+/* sections */
+section{padding:66px 0 6px}
+h2{margin:0 0 24px;font-size:clamp(26px,5vw,35px);line-height:1.15;background:linear-gradient(90deg,#fff,#cbb8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2::before{counter-increment:s;content:"0" counter(s);display:block;font-size:13px;letter-spacing:.35em;color:var(--pink);-webkit-text-fill-color:var(--pink);margin-bottom:4px}
+h2::after{content:"";display:block;width:90px;height:3px;margin-top:12px;border-radius:3px;background:linear-gradient(90deg,var(--pink),var(--blue),transparent)}
+h3{font-size:19px;margin:24px 0 4px;color:var(--blue)}
+h3.k{margin-top:38px;color:var(--amb)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px}
+.grid.w{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card,.ch,.plan{--mx:50%;--my:50%;background:radial-gradient(280px circle at var(--mx) var(--my),#ff7ad926,transparent 70%),var(--glass);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover,.ch:hover{transform:translateY(-4px);border-color:#ff7ad988;box-shadow:0 14px 38px #ff7ad922}
+.card.red{border-color:#ffb86b55}.card.red:hover{border-color:#ffb86b;box-shadow:0 14px 38px #ffb86b24}.card.red h3{color:var(--amb)}
+.card h3{margin-top:0}.card p{margin:0;font-size:16px;color:#d9d6f0}
+.who{font-size:12px;letter-spacing:.22em;color:var(--pink);display:block;margin-bottom:2px}
+.icon{display:flex;gap:14px;align-items:flex-start}.icon svg{flex:none;width:54px;height:54px}
+.stat{margin:12px 0}.stat b{display:flex;justify-content:space-between;font-size:15px;font-weight:500}
+.bar{height:10px;background:#ffffff14;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;width:var(--w);border-radius:10px;background:linear-gradient(90deg,var(--blue),var(--pink));box-shadow:0 0 14px #ff7ad988}
+.stat.rv .bar i{width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}.stat.rv.in .bar i{width:var(--w)}
+.quote{border-left:3px solid var(--pink);padding:8px 0 8px 20px;margin:28px 0;color:var(--txt);font-style:italic;font-size:21px;background:linear-gradient(90deg,#ff7ad912,transparent)}
+.note{font-size:15px;color:var(--mut);border:1px dashed #ffffff33;border-radius:12px;padding:10px 14px}
+.lead::first-letter{float:left;font:700 58px/.85 "Chakra Petch",sans-serif;color:var(--pink);padding:6px 10px 0 0}
+.plan{padding:14px;margin:24px 0}.plan svg{width:100%;height:auto;display:block}.plan figcaption{font-size:14px;color:var(--mut);padding:8px 6px 0}
+svg text{font-family:"Chakra Petch",sans-serif}
+/* chronologie */
+.tl{position:relative;margin:16px 0 0 22px;padding-left:38px;border-left:2px solid #ff7ad94d}
+.ch{position:relative;margin:0 0 22px}
+.ch::before{content:attr(data-n);position:absolute;left:-60px;top:14px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#0d0a21;border:2px solid var(--pink);color:var(--pink);font:700 14px "Chakra Petch",sans-serif;box-shadow:0 0 18px #ff7ad977}
+.ch h3{margin:0 0 4px;color:#fff}.ch p{margin:6px 0 0;color:#d9d6f0}.ch .who{margin:0}
+.ch.now{border-color:#ffb86b99}.ch.now::before{border-color:var(--amb);color:var(--amb);box-shadow:0 0 18px #ffb86b88}
+footer{margin-top:76px;padding-top:26px;border-top:1px solid var(--line);color:var(--mut);text-align:center;font-style:italic}
+#top{position:fixed;right:18px;bottom:18px;z-index:20;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#fff;background:linear-gradient(135deg,#7c9bff,#ff7ad9);opacity:0;pointer-events:none;transition:.3s;box-shadow:0 6px 24px #ff7ad966;font-family:"Chakra Petch",sans-serif}
+#top.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1!important;transform:none!important}}
+
+/* ===== style++ ===== */
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;mix-blend-mode:screen}
+.aurora{position:fixed;left:-25%;right:-25%;top:18%;height:38%;z-index:0;pointer-events:none;background:linear-gradient(100deg,transparent 5%,#5cc8e833 30%,#ff7ad833 55%,#7c9bff33 75%,transparent 95%);filter:blur(46px);transform:skewY(-9deg);animation:aur 20s ease-in-out infinite alternate}
+.aurora.b{top:52%;height:30%;background:linear-gradient(80deg,transparent 10%,#ffb86b22 40%,#8a5cff33 70%,transparent 95%);animation-duration:27s;animation-direction:alternate-reverse}
+@keyframes aur{from{transform:skewY(-9deg) translateX(-6%)}to{transform:skewY(-4deg) translateX(6%)}}
+body::before{content:"";position:fixed;inset:0;z-index:39;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 55%,#00000066 100%)}
+body::after{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27160%27%20height%3D%27160%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.9%27%20numOctaves%3D%272%27%20stitchTiles%3D%27stitch%27/%3E%3C/filter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url%28%23n%29%27/%3E%3C/svg%3E")}
+section{position:relative}
+section::before{content:"";display:block;height:28px;max-width:600px;margin:0 auto 34px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20600%2028%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27a%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23ff7ad9%27%20stop-opacity%3D%270%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23ff7ad9%27/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%237c9bff%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%237c9bff%27%20stop-opacity%3D%270%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%2720%27%20y%3D%2713%27%20width%3D%27250%27%20height%3D%272%27%20fill%3D%27url%28%23a%29%27/%3E%3Crect%20x%3D%27330%27%20y%3D%2713%27%20width%3D%27250%27%20height%3D%272%27%20fill%3D%27url%28%23b%29%27/%3E%3Cpath%20d%3D%27M304%201%20291%2015h8l-4%2012%2015-16h-8z%27%20fill%3D%27%23ffb86b%27/%3E%3Ccircle%20cx%3D%27282%27%20cy%3D%2714%27%20r%3D%273%27%20fill%3D%27%23ff7ad9%27/%3E%3Ccircle%20cx%3D%27318%27%20cy%3D%2714%27%20r%3D%273%27%20fill%3D%27%237c9bff%27/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 0 8px #ff7ad988)}
+.hero h1{background-size:220% 100%;animation:gs 9s ease-in-out infinite alternate}
+@keyframes gs{to{background-position:100% 0}}
+.hero{grid-template-columns:1fr 310px}
+.tilt{perspective:800px;transition:transform .15s ease-out;transform-style:preserve-3d}
+.hero svg,.banner svg{overflow:visible}
+.hero .tilt svg{width:100%;max-width:310px;filter:drop-shadow(0 0 30px #7c4dff88)}
+.spin3{transform-origin:32px 32px;animation:spin 22s linear infinite}
+.spin4{transform-origin:120px 120px;animation:spin 14s linear infinite}.spin4.r{animation-duration:36s;animation-direction:reverse}.spin4.r2{animation-duration:20s;animation-direction:reverse}
+.spin5{transform-origin:150px 150px;animation:spin 34s linear infinite}.spin5.r{animation-duration:52s;animation-direction:reverse}
+.bolt{animation:flick 3.4s steps(1) infinite}.bolt.d2{animation-delay:-1.3s}
+@keyframes flick{0%,9%,13%,100%{opacity:1}10%,12%{opacity:.1}60%{opacity:.7}}
+.sk{animation:suck 4.2s ease-in infinite}
+@keyframes suck{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+.dash{stroke-dasharray:6 6;animation:dash 1.1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-24}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{transform:scale(.8);opacity:.9}to{transform:scale(1.9);opacity:0}}
+/* bannière HUD */
+.banner{background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 4px),radial-gradient(circle at 82% 50%,#6a38d0cc,transparent 56%),radial-gradient(circle at 10% 0%,#ff7ad922,transparent 45%),#090620f2;border-color:#ff7ad94d;box-shadow:0 0 0 1px #ffffff0d inset,0 0 80px #7c4dff44}
+.banner .cn{position:absolute;width:22px;height:22px;border:2px solid var(--pink);opacity:.8;z-index:2}
+.cn.a{top:10px;left:10px;border-right:0;border-bottom:0}.cn.b{top:10px;right:10px;border-left:0;border-bottom:0}.cn.c{bottom:10px;left:10px;border-right:0;border-top:0}.cn.d{bottom:10px;right:10px;border-left:0;border-top:0}
+.big .out{position:relative}
+.big .out::before,.big .out::after{content:attr(data-t);position:absolute;left:0;top:0;opacity:0;-webkit-text-stroke:2px var(--pink);clip-path:inset(0 0 100% 0);animation:gl 6s infinite}
+.big .out::after{-webkit-text-stroke-color:var(--blue);animation-delay:.12s}
+@keyframes gl{0%,90%,100%{opacity:0}91%{opacity:.95;transform:translate(-5px,0);clip-path:inset(8% 0 58% 0)}93%{opacity:.95;transform:translate(5px,0);clip-path:inset(56% 0 8% 0)}95%{opacity:0}}
+.big .fil{text-shadow:0 0 30px #5cc8e855}
+/* cartes HUD */
+.card{position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;top:8px;right:8px;width:14px;height:14px;border-top:2px solid #ff7ad9bb;border-right:2px solid #ff7ad9bb;border-radius:0 6px 0 0;transition:.3s}
+.card::before{content:"";position:absolute;bottom:8px;left:8px;width:14px;height:14px;border-bottom:2px solid #7c9bffbb;border-left:2px solid #7c9bffbb;border-radius:0 0 0 6px;transition:.3s}
+.card:hover::after,.card:hover::before{width:26px;height:26px}
+.icon svg.ico{flex:none;width:64px;height:64px;overflow:visible}
+.card.red::after{border-color:#ffb86bcc}.card.red::before{border-color:#ffb86bcc}
+/* chronologie */
+.tl{border-left:0}
+.tl::before{content:"";position:absolute;left:-2px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,#7c9bff,#ff7ad9 50%,#ffb86b);box-shadow:0 0 12px #ff7ad9aa}
+.ch{padding-right:92px;overflow:visible}
+.ch .vig{position:absolute;right:16px;top:14px;width:58px;height:58px;filter:drop-shadow(0 0 8px #ff7ad9aa);transition:transform .4s}
+.ch:hover .vig{transform:rotate(8deg) scale(1.12)}
+.ch::before{background:radial-gradient(circle,#2b1650,#0d0a21);animation:node 3s ease-in-out infinite}
+@keyframes node{50%{box-shadow:0 0 30px #ff7ad9}}
+.tag{box-shadow:0 0 14px #ff7ad933;backdrop-filter:blur(4px)}
+.plan{box-shadow:0 0 50px #7c4dff22}
+.quote{border-image:linear-gradient(180deg,#ff7ad9,#7c9bff) 1;border-left-width:3px;border-left-style:solid}
+@media(max-width:660px){.hero{grid-template-columns:1fr}.ch{padding-right:70px}.ch .vig{width:42px;height:42px;right:10px}.hero .tilt svg{max-width:260px;margin:auto;display:block}}
+
+.num{font:700 clamp(40px,8vw,58px)/1 "Chakra Petch",sans-serif;background:linear-gradient(100deg,var(--blue),var(--pink) 60%,var(--amb));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px #ff7ad955);margin:2px 0 6px}
+.hero .big2{font-size:clamp(30px,8.2vw,84px)}
+.clv{transform-origin:150px 150px;animation:breath 5s ease-in-out infinite}
+@keyframes breath{50%{transform:scale(1.04)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb86b"/><stop offset="1" stop-color="#ff7ad9"/></linearGradient>
+<linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c9bff"/><stop offset="1" stop-color="#ff7ad9"/></linearGradient>
+<linearGradient id="gC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5cc8e8"/><stop offset="1" stop-color="#7c9bff"/></linearGradient>
+<linearGradient id="gD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7ad9"/><stop offset="1" stop-color="#ffb86b"/></linearGradient>
+<filter id="glw" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bl14" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs></svg>
+<div class="aurora"></div><div class="aurora b"></div><canvas id="fx" aria-hidden="true"></canvas>
+<div id="bar"></div><canvas id="sky" aria-hidden="true"></canvas><div class="nebula"></div>
+<nav id="nav"><a href="#moi">Moi</a><a href="#xp">Expérience</a><a href="#hollow">Pourquoi Hollow</a><a href="#vfx">Coup de main VFX</a><a href="#apport">Mon apport</a><a href="#parcours">Parcours</a><a href="#engagement">Engagements</a></nav>
+<main>
+<div class="banner"><i class="cn a"></i><i class="cn b"></i><i class="cn c"></i><i class="cn d"></i><div class="jp">ブラッククローバー ・ 魔法騎士団</div>
+<div><div class="lbl"><i></i><svg width="14" height="18" viewBox="0 0 14 18" aria-hidden="true"><path d="M8 0 0 10h5l-2 8 9-11H7z" fill="#f2b63a"/></svg><span>FICHE DE PRÉSENTATION</span><em>BLACK CLOVER RP — HOLLOW</em></div>
+<div class="big"><span class="out" data-t="Hollow">Hollow</span><span class="fil"><b>R</b>olepla<b>y</b></span></div></div>
+<svg class="fl" viewBox="0 0 240 240" role="img" aria-label="Emblème : un trèfle lumineux dans un anneau magique"><circle cx="120" cy="120" r="76" fill="#7c4dff" opacity=".45" filter="url(#bl14)"/><circle cx="120" cy="120" r="114" fill="none" stroke="#7c9bff77" stroke-dasharray="1 7" stroke-width="3"/><circle class="spin4 r" cx="120" cy="120" r="104" fill="none" stroke="#ff7ad9aa" stroke-dasharray="30 12 4 12"/>
+<g filter="url(#glw)"><g transform="translate(120 120) rotate(0) scale(.92)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/></g><g transform="translate(120 120) rotate(90) scale(.92)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/></g><g transform="translate(120 120) rotate(180) scale(.92)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/></g><g transform="translate(120 120) rotate(270) scale(.92)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"/></g></g><circle cx="120" cy="120" r="7" fill="#fff" filter="url(#glw)"/>
+<g class="spin4"><circle cx="120" cy="6" r="4.5" fill="#5cc8e8" filter="url(#glw)"/></g><g class="spin4 r2"><circle cx="120" cy="234" r="3.5" fill="#ffb86b" filter="url(#glw)"/></g>
+<path class="bolt" d="M214 40 204 62h9l-6 18 17-24h-10z" fill="#ffd66b" filter="url(#glw)"/></svg></div>
+
+<header class="hero"><div>
+<span class="tag">FICHE DE PRÉSENTATION</span><span class="tag">HOLLOW RP</span>
+<h1 class="big2">PRÉSENTATION</h1><div class="sub">« Streamer · Joueur RP · Fan de Black Clover »</div>
+<p>Votre RP donne envie. Voici qui je suis, ce que je sais faire, et pourquoi j’ai envie de le vivre chez vous.</p>
+<span class="tag">Streamer Gmod</span><span class="tag">Depuis 2023</span><span class="tag">Très actif</span></div>
+<div class="tilt"><svg class="fl" viewBox="0 0 300 300" role="img" aria-label="Un trèfle à quatre feuilles lumineux au centre d’un cercle magique">
+<circle cx="150" cy="150" r="108" fill="#7c4dff" opacity=".45" filter="url(#bl14)"/>
+<circle class="spin5 r" cx="150" cy="150" r="140" fill="none" stroke="#7c9bff88" stroke-dasharray="2 9" stroke-width="2"/>
+<circle class="spin5" cx="150" cy="150" r="124" fill="none" stroke="#ff7ad9aa" stroke-width="5" stroke-dasharray="1 15"/>
+<circle cx="150" cy="150" r="112" fill="none" stroke="#ffb86b88" stroke-width="1.5"/>
+<circle class="spin5 r" cx="150" cy="150" r="100" fill="none" stroke="#5cc8e8aa" stroke-dasharray="26 10 3 10" stroke-width="1.6"/>
+<g class="clv" filter="url(#glw)"><g transform="translate(150 150) rotate(0) scale(1.25)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 -10V-46" stroke="#fff" stroke-opacity=".5" stroke-width="1.4" fill="none"/></g><g transform="translate(150 150) rotate(90) scale(1.25)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 -10V-46" stroke="#fff" stroke-opacity=".5" stroke-width="1.4" fill="none"/></g><g transform="translate(150 150) rotate(180) scale(1.25)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 -10V-46" stroke="#fff" stroke-opacity=".5" stroke-width="1.4" fill="none"/></g><g transform="translate(150 150) rotate(270) scale(1.25)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/><path d="M0 -10V-46" stroke="#fff" stroke-opacity=".5" stroke-width="1.4" fill="none"/></g></g>
+<path d="M150 150Q168 196 206 228" stroke="url(#gA)" stroke-width="6" stroke-linecap="round" fill="none" filter="url(#glw)"/>
+<circle cx="150" cy="150" r="9" fill="#fff" opacity=".9" filter="url(#glw)"/>
+<circle class="sk" cx="282" cy="183" r="1.6" fill="#ff7ad9" style="--dx:-105px;--dy:-26px;animation-delay:-0.0s"/><circle class="sk" cx="244" cy="231" r="2.3" fill="#7c9bff" style="--dx:-75px;--dy:-65px;animation-delay:-0.3s"/><circle class="sk" cx="181" cy="258" r="3.0" fill="#ffb86b" style="--dx:-24px;--dy:-86px;animation-delay:-0.7s"/><circle class="sk" cx="109" cy="255" r="1.6" fill="#ff7ad9" style="--dx:33px;--dy:-84px;animation-delay:-1.0s"/><circle class="sk" cx="49" cy="225" r="2.3" fill="#7c9bff" style="--dx:81px;--dy:-60px;animation-delay:-1.4s"/><circle class="sk" cx="15" cy="174" r="3.0" fill="#ffb86b" style="--dx:108px;--dy:-20px;animation-delay:-1.8s"/><circle class="sk" cx="18" cy="117" r="1.6" fill="#ff7ad9" style="--dx:105px;--dy:26px;animation-delay:-2.1s"/><circle class="sk" cx="56" cy="69" r="2.3" fill="#7c9bff" style="--dx:75px;--dy:65px;animation-delay:-2.4s"/><circle class="sk" cx="119" cy="42" r="3.0" fill="#ffb86b" style="--dx:24px;--dy:86px;animation-delay:-2.8s"/><circle class="sk" cx="191" cy="45" r="1.6" fill="#ff7ad9" style="--dx:-33px;--dy:84px;animation-delay:-3.1s"/><circle class="sk" cx="251" cy="75" r="2.3" fill="#7c9bff" style="--dx:-81px;--dy:60px;animation-delay:-3.5s"/><circle class="sk" cx="285" cy="126" r="3.0" fill="#ffb86b" style="--dx:-108px;--dy:20px;animation-delay:-3.8s"/>
+<path class="bolt" d="M246 44 236 66h9l-6 18 17-24h-10z" fill="#ffd66b" filter="url(#glw)"/><path class="bolt d2" d="M52 218 44 236h7l-5 14 14-19h-8z" fill="#ffd66b" filter="url(#glw)"/></svg></div></header>
+
+<section id="moi"><h2>Qui suis-je ?</h2>
+<p class="lead">Je suis un joueur de Garry’s Mod qui fait du roleplay et qui le partage en stream. Le RP est pour moi la meilleure façon de jouer : on construit des histoires à plusieurs, et chaque scène peut devenir un souvenir. Aujourd’hui, c’est Hollow qui me fait envie.</p>
+<div class="grid">
+<div class="card"><span class="who">RÔLE</span><div class="num" style="font-size:30px">Streamer</div><p>Garry’s Mod</p></div>
+<div class="card"><span class="who">DEPUIS</span><div class="num">2023</div><p>Je stream sur Gmod.</p></div>
+<div class="card"><span class="who">ACTIVITÉ</span><div class="num">7/7</div><p>Super actif, tous les jours.</p></div>
+<div class="card"><span class="who">UNIVERS</span><div class="num" style="font-size:30px">Black Clover</div><p>Mon coup de cœur.</p></div></div></section>
+
+<section id="xp"><h2>Mon expérience RP</h2>
+<p>J’ai de l’expérience en roleplay sur Garry’s Mod, et je suis habitué à jouer devant du monde grâce à mes lives.</p>
+<div class="grid w">
+<div class="card icon"><svg class="ico" viewBox="0 0 64 64"><rect x="5" y="10" width="54" height="36" rx="7" fill="none" stroke="url(#gB)" stroke-width="3.5" filter="url(#glw)"/><path d="M27 20l16 8-16 8z" fill="url(#gB)" filter="url(#glw)"/><path d="M20 55h24M32 46v9" stroke="url(#gB)" stroke-width="3.5" stroke-linecap="round"/></svg><p><span class="who">LE STREAM</span><b>Depuis 2023.</b> Je stream Garry’s Mod régulièrement. Jouer devant un public m’a appris à rendre mes scènes lisibles et agréables pour ceux qui regardent.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><circle cx="32" cy="32" r="25" fill="none" stroke="url(#gC)" stroke-width="3.5" filter="url(#glw)"/><g class="spin3"><path d="M32 32V14" stroke="url(#gC)" stroke-width="3.5" stroke-linecap="round"/></g><path d="M32 32l12 7" stroke="url(#gC)" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="32" r="3.5" fill="#fff"/></svg><p><span class="who">L’ACTIVITÉ</span><b>Je suis super actif.</b> Présent tous les jours, je n’ai pas besoin d’être relancé pour avancer une scène ou répondre à un partenaire.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M7 12c8-4 17-4 25 3 8-7 17-7 25-3v38c-8-4-17-4-25 3-8-7-17-7-25-3z" fill="url(#gD)" filter="url(#glw)"/><path d="M32 15v38" stroke="#ffffffaa" stroke-width="1.6"/><path d="M14 22c5-1 10 0 14 2M14 31c5-1 10 0 14 2M36 24c4-2 9-3 14-2M36 33c4-2 9-3 14-2" stroke="#05040d88" stroke-width="1.6" fill="none"/></svg><p><span class="who">LE RP</span><b>Des histoires, pas des combats.</b> J’aime les personnages qui évoluent, les rivalités, les enjeux. Gagner m’intéresse moins que la scène qui reste en mémoire.</p></div></div></section>
+
+<section id="hollow"><h2>Pourquoi Hollow ?</h2>
+<p class="quote" style="margin-top:0">Votre RP donne envie.</p>
+<div class="grid w">
+<div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M32 3l7 21 21 8-21 8-7 21-7-21-21-8 21-8z" fill="url(#gA)" filter="url(#glw)"/><path d="M52 6l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="url(#gC)"/></svg><p><span class="who">L’ENVIE</span><b>Un RP qui donne envie.</b> Ce que je vois de Hollow m’attire : on sent un vrai travail derrière, et l’envie d’y jouer vient toute seule.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M3 32C12 16 22 10 32 10s20 6 29 22c-9 16-19 22-29 22S12 48 3 32z" fill="none" stroke="url(#gA)" stroke-width="3.5" filter="url(#glw)"/><circle cx="32" cy="32" r="10" fill="url(#gA)" filter="url(#glw)"/><circle cx="28" cy="28" r="3.5" fill="#fff" opacity=".6"/></svg><p><span class="who">L’INTÉRÊT</span><b>Un RP intéressant.</b> Les enjeux, les scènes et l’univers m’intéressent vraiment. J’ai envie de m’y investir dans la durée.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><g filter="url(#glw)"><g transform="translate(32 32) rotate(0) scale(.42)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)"/></g><g transform="translate(32 32) rotate(90) scale(.42)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)"/></g><g transform="translate(32 32) rotate(180) scale(.42)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)"/></g><g transform="translate(32 32) rotate(270) scale(.42)"><path d="M0 -6C-6-22-26-30-26-48-26-62-8-66 0-52 8-66 26-62 26-48 26-30 6-22 0-6Z" fill="url(#gB)"/></g></g></svg><p><span class="who">L’UNIVERS</span><b>J’adore Black Clover.</b> Un monde où chacun a son grimoire et sa magie, où la volonté compte autant que le talent : c’est exactement le genre d’histoire que j’ai envie de jouer.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M32 56C10 40 4 28 8 18 12 8 26 8 32 20 38 8 52 8 56 18 60 28 54 40 32 56Z" fill="url(#gD)" filter="url(#glw)"/><path d="M18 20c2-3 6-4 9-1" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none" stroke-linecap="round"/></svg><p><span class="who">LA SINCÉRITÉ</span><b>Je n’ai pas touché à Zenkai.</b> Mon envie vient de Hollow, et de rien d’autre.</p></div></div></section>
+
+<section id="vfx"><h2>Un coup de main pour votre VFX maker</h2>
+<div class="grid w">
+<div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M32 3l7 21 21 8-21 8-7 21-7-21-21-8 21-8z" fill="url(#gA)" filter="url(#glw)"/><path d="M52 6l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="url(#gC)"/></svg><p><span class="who">ENTRAIDE</span><b>J’ai déjà aidé.</b> J’ai donné un coup de main à un VFX maker de Hollow : quelques conseils sur certains éléments.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><circle cx="22" cy="20" r="8" fill="url(#gC)" filter="url(#glw)"/><circle cx="44" cy="22" r="7" fill="url(#gB)" filter="url(#glw)"/><path d="M6 54c0-13 7-19 16-19s16 6 16 19zM36 54c0-9 4-14 10-14s12 5 12 14z" fill="url(#gC)" filter="url(#glw)"/></svg><p><span class="who">ÉTAT D’ESPRIT</span><b>Une équipe qui se serre les coudes.</b> Pour moi, un serveur RP, c’est aussi des gens qui s’entraident. Je n’ai pas attendu d’être accepté pour m’intéresser à votre projet.</p></div></div></section>
+
+<section id="apport"><h2>Ce que j’apporte à Hollow</h2>
+<div class="grid w">
+<div class="card icon"><svg class="ico" viewBox="0 0 64 64"><circle cx="32" cy="32" r="25" fill="none" stroke="url(#gC)" stroke-width="3.5" filter="url(#glw)"/><g class="spin3"><path d="M32 32V14" stroke="url(#gC)" stroke-width="3.5" stroke-linecap="round"/></g><path d="M32 32l12 7" stroke="url(#gC)" stroke-width="3.5" stroke-linecap="round"/><circle cx="32" cy="32" r="3.5" fill="#fff"/></svg><p><span class="who">ACTIVITÉ</span><b>Toujours là.</b> Je suis présent tous les jours, avec des scènes à lancer et des partenaires à retrouver.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><rect x="5" y="10" width="54" height="36" rx="7" fill="none" stroke="url(#gB)" stroke-width="3.5" filter="url(#glw)"/><path d="M27 20l16 8-16 8z" fill="url(#gB)" filter="url(#glw)"/><path d="M20 55h24M32 46v9" stroke="url(#gB)" stroke-width="3.5" stroke-linecap="round"/></svg><p><span class="who">VISIBILITÉ</span><b>Mes lives.</b> Si le staff est d’accord, mes streams peuvent faire découvrir Hollow à de nouveaux joueurs.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M38 4 14 36h14l-6 24 28-34H34z" fill="url(#gD)" filter="url(#glw)"/></svg><p><span class="who">RETOURS</span><b>Un regard extérieur.</b> Je donne des conseils constructifs, comme pour le VFX, avec respect et sans jamais imposer.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M32 56C10 40 4 28 8 18 12 8 26 8 32 20 38 8 52 8 56 18 60 28 54 40 32 56Z" fill="url(#gD)" filter="url(#glw)"/><path d="M18 20c2-3 6-4 9-1" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none" stroke-linecap="round"/></svg><p><span class="who">AMBIANCE</span><b>Je mets les autres en valeur.</b> Un adversaire bien joué, une rivalité bien écrite : je cherche des scènes où tout le monde repart avec quelque chose.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M7 12c8-4 17-4 25 3 8-7 17-7 25-3v38c-8-4-17-4-25 3-8-7-17-7-25-3z" fill="url(#gD)" filter="url(#glw)"/><path d="M32 15v38" stroke="#ffffffaa" stroke-width="1.6"/><path d="M14 22c5-1 10 0 14 2M14 31c5-1 10 0 14 2M36 24c4-2 9-3 14-2M36 33c4-2 9-3 14-2" stroke="#05040d88" stroke-width="1.6" fill="none"/></svg><p><span class="who">PERSONNAGE</span><b>Un perso à construire avec vous.</b> J’arrive avec des idées et l’envie de les faire valider par le staff, dans le respect du lore de Black Clover.</p></div><div class="card icon"><svg class="ico" viewBox="0 0 64 64"><path d="M32 3l7 21 21 8-21 8-7 21-7-21-21-8 21-8z" fill="url(#gA)" filter="url(#glw)"/><path d="M52 6l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="url(#gC)"/></svg><p><span class="who">ÉVÉNEMENTS</span><b>Prêt à participer.</b> Quêtes, affrontements, scènes de groupe : je suis partant pour animer le serveur.</p></div></div></section>
+
+<section id="parcours"><h2>Mon parcours et mon intégration</h2>
+<figure class="plan"><svg viewBox="0 0 640 160" role="img" aria-label="Plan : mon parcours de 2023 à Hollow">
+<defs><linearGradient id="rd" x1="0" x2="1"><stop offset="0" stop-color="#7c9bff"/><stop offset=".6" stop-color="#ff7ad9"/><stop offset="1" stop-color="#ffb86b"/></linearGradient></defs>
+<rect x="50" y="78" width="540" height="4" rx="2" fill="url(#rd)" filter="url(#glw)"/>
+<path class="dash" d="M50 80H590" stroke="#fff" stroke-opacity=".6" stroke-width="2" fill="none"/>
+<g filter="url(#glw)"><circle cx="50" cy="80" r="13" fill="#7c9bff"/><circle cx="230" cy="80" r="13" fill="#b27cff"/><circle cx="410" cy="80" r="13" fill="#ff7ad9"/><circle cx="590" cy="80" r="15" fill="#ffb86b"/></g>
+<circle class="pulse" cx="590" cy="80" r="17" fill="none" stroke="#ffb86b" stroke-width="2"/>
+<g fill="#ece9fb" font-size="17" font-weight="700" text-anchor="middle"><text x="50" y="52">2023</text><text x="230" y="52">Depuis</text><text x="410" y="52">Hollow</text><text x="590" y="52" fill="#ffb86b">Demain</text></g>
+<g fill="#a9a5d1" font-size="14" text-anchor="middle"><text x="50" y="124">Début du stream Gmod</text><text x="230" y="124">RP et lives réguliers</text><text x="410" y="124">L’envie de Hollow</text><text x="590" y="124">Mon arrivée</text></g></svg>
+<figcaption>Plan 1 : mon parcours, de mes premiers lives sur Gmod jusqu’à Hollow.</figcaption></figure>
+<h3 class="k">Mon plan d’intégration</h3>
+<div class="tl">
+<article class="ch" data-n="1"><svg class="vig" viewBox="0 0 64 64" fill="none" stroke="url(#gB)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="8" fill="url(#gB)"/></svg><span class="who">PHASE 1</span><h3>Découvrir et écouter</h3><p>Je lis le règlement et le lore, j’observe les scènes, je pose des questions au staff et je m’imprègne de l’ambiance avant de lancer quoi que ce soit.</p></article><article class="ch" data-n="2"><svg class="vig" viewBox="0 0 64 64" fill="none" stroke="url(#gB)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 8l7 14 15 2-11 11 3 15-14-8-14 8 3-15L10 22l15-2z"/></svg><span class="who">PHASE 2</span><h3>Créer mon personnage</h3><p>Je construis un personnage original, fidèle à l’univers de Black Clover, que je propose au staff et que je fais évoluer avec ses retours.</p></article><article class="ch now" data-n="3"><svg class="vig" viewBox="0 0 64 64" fill="none" stroke="url(#gB)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 8 8 54h48z"/><path d="M32 8v46M20 30h24M14 42h36"/></svg><span class="who">PHASE 3</span><h3>Jouer et m’impliquer</h3><p>Premières scènes, rivalités, événements, conseils aux autres. J’avance à mon rythme, sans jamais écraser personne.</p></article>
+</div></section>
+
+<section id="engagement"><h2>Mes engagements</h2>
+<div class="grid">
+<div class="card"><span class="who">RESPECT</span><h3>Règlement et staff</h3><p>Je respecte les règles, les décisions du staff et le rythme du serveur.</p></div>
+<div class="card"><span class="who">FAIR-PLAY</span><h3>Pas de powergaming</h3><p>J’accepte les défaites, les sanctions et les conséquences RP de mon personnage.</p></div>
+<div class="card"><span class="who">COMMUNICATION</span><h3>Toujours joignable</h3><p>Je préviens le staff avant tout arc important, et je reste ouvert aux retours.</p></div></div>
+<p class="quote">Je viens pour jouer des histoires avec vous, pas pour gagner.</p></section>
+<footer>Fiche de présentation · Hollow RP · Black Clover<br>ブラッククローバー ・ 魔法騎士団</footer>
+</main>
+<a id="top" href="#" aria-label="Retour en haut">↑</a>
+<script>
+(function(){
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var c=document.getElementById('sky'),x=c.getContext('2d'),W,H,S=[],M=[];
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;S=[];for(var i=0;i<Math.min(260,W*H/6000);i++)S.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.5+.3,p:Math.random()*6.28,v:Math.random()*.02+.005})}
+function frame(){
+x.clearRect(0,0,W,H);
+S.forEach(function(s){s.p+=s.v;x.globalAlpha=.4+.6*Math.abs(Math.sin(s.p));x.fillStyle='#fff';x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill()});
+x.globalAlpha=1;
+if(!calm&&Math.random()<.016)M.push({x:Math.random()*W*1.1,y:Math.random()*H*.4,vx:-(6+Math.random()*5),vy:3+Math.random()*3,l:1});
+M=M.filter(function(m){m.x+=m.vx;m.y+=m.vy;m.l-=.012;if(m.l<=0)return false;
+var g=x.createLinearGradient(m.x,m.y,m.x-m.vx*7,m.y-m.vy*7);g.addColorStop(0,'rgba(255,122,217,'+m.l+')');g.addColorStop(1,'rgba(255,122,217,0)');
+x.strokeStyle=g;x.lineWidth=2;x.beginPath();x.moveTo(m.x,m.y);x.lineTo(m.x-m.vx*7,m.y-m.vy*7);x.stroke();return true});
+if(!calm)requestAnimationFrame(frame)}
+size();addEventListener('resize',size);frame();
+var bar=document.getElementById('bar'),top_=document.getElementById('top');
+function prog(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')';top_.classList.toggle('show',scrollY>700)}
+addEventListener('scroll',prog,{passive:true});prog();
+document.addEventListener('pointermove',function(e){var t=e.target.closest&&e.target.closest('.card,.ch');if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
+var links=[].slice.call(document.querySelectorAll('#nav a'));
+if('IntersectionObserver' in window){
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){var on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on&&a.scrollIntoView)a.scrollIntoView({block:'nearest',inline:'center'})})}})},{rootMargin:'-35% 0px -55% 0px'});
+document.querySelectorAll('section').forEach(function(s){so.observe(s)});
+if(!calm){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){t.classList.remove('rv','in');t.style.transitionDelay=''},1500)}})},{threshold:.1});
+document.querySelectorAll('section>h2,section>h3,section>p,section>.lead,.stat,.card,.ch,.plan').forEach(function(e){var i=[].indexOf.call(e.parentNode.children,e);e.style.transitionDelay=(i%4*90)+'ms';e.classList.add('rv');io.observe(e)})}}
+})();
+</script>
+<script>
+(function(){
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var c=document.getElementById('fx'),x=c.getContext('2d'),W,H,O=[],P=[];
+var cols=['255,122,217','124,155,255','255,184,107','92,200,232'];
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;O=[];P=[];
+for(var i=0;i<14;i++)O.push({x:Math.random()*W,y:Math.random()*H,r:50+Math.random()*100,c:cols[i%4],vx:(Math.random()-.5)*.18,vy:-.05-Math.random()*.16,a:.05+Math.random()*.07});
+for(var j=0;j<46;j++)P.push({x:Math.random()*W,y:Math.random()*H,r:.8+Math.random()*1.8,vy:-.2-Math.random()*.5,c:cols[j%4],ph:Math.random()*6})}
+function draw(){
+x.clearRect(0,0,W,H);x.globalCompositeOperation='lighter';
+O.forEach(function(o){o.x+=o.vx;o.y+=o.vy;if(o.y<-o.r)o.y=H+o.r;if(o.x<-o.r)o.x=W+o.r;if(o.x>W+o.r)o.x=-o.r;
+var g=x.createRadialGradient(o.x,o.y,0,o.x,o.y,o.r);g.addColorStop(0,'rgba('+o.c+','+o.a+')');g.addColorStop(1,'rgba('+o.c+',0)');x.fillStyle=g;x.beginPath();x.arc(o.x,o.y,o.r,0,6.28);x.fill()});
+P.forEach(function(p){p.y+=p.vy;p.ph+=.03;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}x.globalAlpha=.3+.5*Math.abs(Math.sin(p.ph));x.fillStyle='rgb('+p.c+')';x.beginPath();x.arc(p.x,p.y,p.r,0,6.28);x.fill()});
+x.globalAlpha=1;x.globalCompositeOperation='source-over';
+if(!calm)requestAnimationFrame(draw)}
+size();addEventListener('resize',size);draw();
+var t=document.querySelector('.tilt');
+if(t&&!calm)document.addEventListener('pointermove',function(e){var r=t.getBoundingClientRect(),dx=(e.clientX-(r.left+r.width/2))/innerWidth,dy=(e.clientY-(r.top+r.height/2))/innerHeight;t.style.transform='rotateY('+(dx*24).toFixed(2)+'deg) rotateX('+(-dy*24).toFixed(2)+'deg)'},{passive:true});
+})();
+</script>
+</body>
+</html>
